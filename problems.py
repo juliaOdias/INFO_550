@@ -1,7 +1,8 @@
 import numpy as np
 
 class ConnectFour:
-    def __init__(self):
+    def __init__(self, evaluation_mode="baseline"):
+        self.evaluation_mode = evaluation_mode
         self.board = np.zeros((6, 7), dtype=int)
         self.current_player = 1
 
@@ -44,6 +45,21 @@ class ConnectFour:
             print(" ".join([symbols[x] for x in row]))
         print("-------------")
 
+    def count_immediate_threats(self, player):
+        threats = 0
+
+        for col in self.get_valid_moves():
+            for row in range(5, -1, -1):
+                if self.board[row, col] == 0:
+                    self.board[row, col] = player
+                    try:
+                        if self.check_winner() == player:
+                            threats += 1
+                    finally:
+                        self.board[row, col] = 0
+                    break
+
+        return threats
     
     def evaluate_board(self):
         def score_window(window, player):
@@ -68,7 +84,6 @@ class ConnectFour:
         def evaluate_player(player):
             score = 0
 
-            # Center column control
             center = list(self.board[:, 3])
             score += center.count(player) * 6
             for row in range(6):
@@ -96,10 +111,21 @@ class ConnectFour:
 
             return score
 
-        return (
+        score = (
             evaluate_player(1) -
             evaluate_player(-1)
         ) / 2
+
+        # Optional immediate threat evaluation
+        if self.evaluation_mode == "tactical":
+            own_threats = self.count_immediate_threats(1)
+            opponent_threats = self.count_immediate_threats(-1)
+
+            score += 100 * (
+                own_threats - opponent_threats
+            )
+
+        return score
 
 
 class Othello:
