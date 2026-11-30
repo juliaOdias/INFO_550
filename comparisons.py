@@ -243,6 +243,114 @@ def run_experiments(positions_count=2,
 
     return rows
 
+def run_hypothesis_experiments(
+        positions_count=10,
+        depth=3,
+        iterations=120):
+
+    output = Path("hypothesis_results.csv")
+
+    fields = [
+        "game",
+        "stage",
+        "position",
+        "occupancy",
+        "evaluation_mode",
+        "depth",
+        "iterations",
+        "minimax_player",
+        "seed",
+        "winner",
+        "minimax_time",
+        "mcts_time",
+        "moves_count"
+    ]
+
+    games = [
+        (
+            ConnectFour,
+            "Connect Four",
+            ["baseline", "no_threats", "tactical"]
+        ),
+        (
+            Othello,
+            "Othello",
+            ["baseline", "mobility"]
+        )
+    ]
+
+    with output.open(
+            "w", newline="", encoding="utf-8") as file:
+
+        writer = csv.DictWriter(
+            file, fieldnames=fields
+        )
+        writer.writeheader()
+        for game_index, (
+                game_class, game_name, modes
+        ) in enumerate(games):
+
+            for stage_index, stage in enumerate(
+                    ["Early", "Endgame"]):
+                positions = generate_positions(
+                    game_class,
+                    stage,
+                    count=positions_count
+                )
+                if len(positions) < positions_count:
+                    print("WARNING: Fewer positions than requested.")
+                for position_id, (
+                        game, occupancy
+                ) in enumerate(positions, start=1):
+                    for minimax_first in [True, False]:
+                        seed = (800000
+                            + game_index * 1000000
+                            + stage_index * 100000
+                            + position_id * 100
+                            + (0 if minimax_first else 1))
+                        for mode in modes:
+                            test_game = copy.deepcopy(game)
+                            test_game.evaluation_mode = mode
+                            winner, mm_time, mc_time, moves = (
+                                play_match(
+                                    test_game,
+                                    minimax_first=minimax_first,
+                                    seed=seed,
+                                    depth=depth,
+                                    iterations=iterations
+                                )
+                            )
+
+                            row = {
+                                "game": game_name,
+                                "stage": stage,
+                                "position": position_id,
+                                "occupancy": round(
+                                    float(occupancy), 3
+                                ),
+                                "evaluation_mode": mode,
+                                "depth": depth,
+                                "iterations": iterations,
+                                "minimax_player": (
+                                    1 if minimax_first else -1
+                                ),
+                                "seed": seed,
+                                "winner": winner,
+                                "minimax_time": round(mm_time, 4),
+                                "mcts_time": round(mc_time, 4),
+                                "moves_count": moves
+                            }
+                            writer.writerow(row)
+                            file.flush()
+                            print(
+                                f"{game_name} | {stage} | "
+                                f"Position {position_id} | "
+                                f"Mode: {mode} | "
+                                f"Winner: {winner}",
+                                flush=True
+                            )
+    print("Saved hypothesis_results.csv")
+
 def plot_results(rows):
     if not rows:
         return

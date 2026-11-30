@@ -63,6 +63,8 @@ class ConnectFour:
     
     def evaluate_board(self):
         def score_window(window, player):
+            if self.evaluation_mode == "no_threats":
+                return 0
             own = window.count(player)
             opponent = window.count(-player)
             empty = window.count(0)
@@ -115,8 +117,6 @@ class ConnectFour:
             evaluate_player(1) -
             evaluate_player(-1)
         ) / 2
-
-        # Optional immediate threat evaluation
         if self.evaluation_mode == "tactical":
             own_threats = self.count_immediate_threats(1)
             opponent_threats = self.count_immediate_threats(-1)
