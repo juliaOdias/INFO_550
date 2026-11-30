@@ -103,7 +103,8 @@ class ConnectFour:
 
 
 class Othello:
-    def __init__(self):
+    def __init__(self, evaluation_mode="baseline"):
+        self.evaluation_mode = evaluation_mode
         self.board = np.zeros((8, 8), dtype=int)
         self.current_player = 1
 
@@ -207,7 +208,13 @@ class Othello:
         print("X:", np.sum(self.board == 1),
               "O:", np.sum(self.board == -1))
 
-    
+    def evaluate_mobility(self):
+        player_moves = len(self.get_valid_moves(1))
+        opponent_moves = len(self.get_valid_moves(-1))
+
+        return player_moves - opponent_moves
+
+
     def evaluate_board(self):
         weights = np.array([
             [100, -20, 10,  5,  5, 10, -20, 100],
@@ -227,4 +234,9 @@ class Othello:
             np.sum(self.board == -1)
         )
 
-        return float(positional_score + piece_score)
+        score = positional_score + piece_score
+        if self.evaluation_mode == "mobility":
+            mobility_score = self.evaluate_mobility()
+            score += 10 * mobility_score
+
+        return float(score)
