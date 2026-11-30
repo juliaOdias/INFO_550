@@ -1,0 +1,201 @@
+game,stage,position,occupancy,evaluation_mode,depth,iterations,minimax_player,seed,winner,minimax_time,mcts_time,moves_count
+Connect Four,Early,1,0.214,baseline,3,120,1,800100,Minimax,0.2281,0.3711,10
+Connect Four,Early,1,0.214,no_threats,3,120,1,800100,Minimax,0.2199,0.4383,8
+Connect Four,Early,1,0.214,tactical,3,120,1,800100,Minimax,0.8399,0.4575,10
+Connect Four,Early,1,0.214,baseline,3,120,-1,800101,Minimax,0.3151,0.3888,23
+Connect Four,Early,1,0.214,no_threats,3,120,-1,800101,MCTS,0.239,0.6876,26
+Connect Four,Early,1,0.214,tactical,3,120,-1,800101,Minimax,0.8157,0.4031,23
+Connect Four,Early,2,0.214,baseline,3,120,1,800200,Minimax,0.4172,0.9597,20
+Connect Four,Early,2,0.214,no_threats,3,120,1,800200,Minimax,0.2574,0.9844,26
+Connect Four,Early,2,0.214,tactical,3,120,1,800200,Minimax,1.4351,1.9197,16
+Connect Four,Early,2,0.214,baseline,3,120,-1,800201,Minimax,0.6993,0.9475,5
+Connect Four,Early,2,0.214,no_threats,3,120,-1,800201,Minimax,0.3189,0.4423,7
+Connect Four,Early,2,0.214,tactical,3,120,-1,800201,Minimax,1.9809,0.9051,17
+Connect Four,Early,3,0.214,baseline,3,120,1,800300,Minimax,1.7751,2.6459,10
+Connect Four,Early,3,0.214,no_threats,3,120,1,800300,Minimax,0.6685,1.6192,12
+Connect Four,Early,3,0.214,tactical,3,120,1,800300,Minimax,2.0545,0.9256,10
+Connect Four,Early,3,0.214,baseline,3,120,-1,800301,Minimax,0.3986,0.5608,7
+Connect Four,Early,3,0.214,no_threats,3,120,-1,800301,Minimax,0.3955,0.6599,7
+Connect Four,Early,3,0.214,tactical,3,120,-1,800301,Minimax,1.2951,0.9184,9
+Connect Four,Early,4,0.214,baseline,3,120,1,800400,Minimax,0.3673,0.7428,10
+Connect Four,Early,4,0.214,no_threats,3,120,1,800400,Minimax,0.2033,0.4819,14
+Connect Four,Early,4,0.214,tactical,3,120,1,800400,Minimax,1.4361,0.7173,22
+Connect Four,Early,4,0.214,baseline,3,120,-1,800401,Minimax,0.0535,0.0582,3
+Connect Four,Early,4,0.214,no_threats,3,120,-1,800401,Minimax,0.0633,0.044,3
+Connect Four,Early,4,0.214,tactical,3,120,-1,800401,Minimax,0.1465,0.054,3
+Connect Four,Early,5,0.214,baseline,3,120,1,800500,Minimax,0.2485,0.5599,12
+Connect Four,Early,5,0.214,no_threats,3,120,1,800500,Minimax,0.2141,0.8616,28
+Connect Four,Early,5,0.214,tactical,3,120,1,800500,Minimax,1.0748,0.6723,12
+Connect Four,Early,5,0.214,baseline,3,120,-1,800501,Minimax,0.8141,0.9457,13
+Connect Four,Early,5,0.214,no_threats,3,120,-1,800501,MCTS,0.4501,1.2552,22
+Connect Four,Early,5,0.214,tactical,3,120,-1,800501,Minimax,3.929,1.3561,15
+Connect Four,Early,6,0.214,baseline,3,120,1,800600,Minimax,0.1485,0.1008,2
+Connect Four,Early,6,0.214,no_threats,3,120,1,800600,Minimax,0.0216,0.1492,2
+Connect Four,Early,6,0.214,tactical,3,120,1,800600,Minimax,0.0697,0.0905,2
+Connect Four,Early,6,0.214,baseline,3,120,-1,800601,Minimax,0.1878,0.1928,5
+Connect Four,Early,6,0.214,no_threats,3,120,-1,800601,Minimax,0.2455,0.2217,5
+Connect Four,Early,6,0.214,tactical,3,120,-1,800601,Minimax,0.3053,0.1344,5
+Connect Four,Early,7,0.214,baseline,3,120,1,800700,Minimax,0.5122,0.8643,18
+Connect Four,Early,7,0.214,no_threats,3,120,1,800700,Minimax,0.3029,0.8894,32
+Connect Four,Early,7,0.214,tactical,3,120,1,800700,Minimax,1.0805,0.7725,18
+Connect Four,Early,7,0.214,baseline,3,120,-1,800701,Minimax,0.2971,0.356,11
+Connect Four,Early,7,0.214,no_threats,3,120,-1,800701,Minimax,0.0832,0.1796,5
+Connect Four,Early,7,0.214,tactical,3,120,-1,800701,Minimax,0.9127,0.3706,11
+Connect Four,Early,8,0.214,baseline,3,120,1,800800,MCTS,0.5773,1.0169,31
+Connect Four,Early,8,0.214,no_threats,3,120,1,800800,MCTS,0.2877,0.8498,19
+Connect Four,Early,8,0.214,tactical,3,120,1,800800,Minimax,0.4448,0.3202,6
+Connect Four,Early,8,0.214,baseline,3,120,-1,800801,Minimax,0.6123,0.8043,29
+Connect Four,Early,8,0.214,no_threats,3,120,-1,800801,MCTS,0.2642,0.4112,12
+Connect Four,Early,8,0.214,tactical,3,120,-1,800801,MCTS,1.0814,0.5982,14
+Connect Four,Early,9,0.214,baseline,3,120,1,800900,MCTS,0.5947,0.8993,25
+Connect Four,Early,9,0.214,no_threats,3,120,1,800900,Minimax,0.2444,0.983,24
+Connect Four,Early,9,0.214,tactical,3,120,1,800900,MCTS,1.9062,0.7801,21
+Connect Four,Early,9,0.214,baseline,3,120,-1,800901,MCTS,0.6422,0.8417,30
+Connect Four,Early,9,0.214,no_threats,3,120,-1,800901,MCTS,0.2736,0.7482,20
+Connect Four,Early,9,0.214,tactical,3,120,-1,800901,Minimax,1.2931,0.6009,15
+Connect Four,Early,10,0.214,baseline,3,120,1,801000,Minimax,0.1508,0.3425,8
+Connect Four,Early,10,0.214,no_threats,3,120,1,801000,Minimax,0.0825,0.3272,8
+Connect Four,Early,10,0.214,tactical,3,120,1,801000,Minimax,0.4621,0.324,8
+Connect Four,Early,10,0.214,baseline,3,120,-1,801001,MCTS,0.7731,0.6552,22
+Connect Four,Early,10,0.214,no_threats,3,120,-1,801001,Minimax,0.3061,0.7026,23
+Connect Four,Early,10,0.214,tactical,3,120,-1,801001,MCTS,1.2046,0.7186,22
+Connect Four,Endgame,1,0.714,baseline,3,120,1,900100,Minimax,0.0126,0.0196,3
+Connect Four,Endgame,1,0.714,no_threats,3,120,1,900100,Minimax,0.0172,0.0305,3
+Connect Four,Endgame,1,0.714,tactical,3,120,1,900100,Minimax,0.0322,0.032,3
+Connect Four,Endgame,1,0.714,baseline,3,120,-1,900101,MCTS,0.0248,0.078,5
+Connect Four,Endgame,1,0.714,no_threats,3,120,-1,900101,MCTS,0.011,0.0795,5
+Connect Four,Endgame,1,0.714,tactical,3,120,-1,900101,MCTS,0.0342,0.0723,5
+Connect Four,Endgame,2,0.714,baseline,3,120,1,900200,Minimax,0.0028,0.0,1
+Connect Four,Endgame,2,0.714,no_threats,3,120,1,900200,Minimax,0.004,0.0,1
+Connect Four,Endgame,2,0.714,tactical,3,120,1,900200,Minimax,0.01,0.0,1
+Connect Four,Endgame,2,0.714,baseline,3,120,-1,900201,MCTS,0.0,0.031,1
+Connect Four,Endgame,2,0.714,no_threats,3,120,-1,900201,MCTS,0.0,0.0217,1
+Connect Four,Endgame,2,0.714,tactical,3,120,-1,900201,MCTS,0.0,0.0245,1
+Connect Four,Endgame,3,0.714,baseline,3,120,1,900300,MCTS,0.0409,0.0644,4
+Connect Four,Endgame,3,0.714,no_threats,3,120,1,900300,MCTS,0.0179,0.0246,2
+Connect Four,Endgame,3,0.714,tactical,3,120,1,900300,MCTS,0.0747,0.065,4
+Connect Four,Endgame,3,0.714,baseline,3,120,-1,900301,Minimax,0.0139,0.0482,2
+Connect Four,Endgame,3,0.714,no_threats,3,120,-1,900301,Minimax,0.0084,0.036,2
+Connect Four,Endgame,3,0.714,tactical,3,120,-1,900301,Minimax,0.0218,0.0376,2
+Connect Four,Endgame,4,0.714,baseline,3,120,1,900400,Minimax,0.0097,0.0,1
+Connect Four,Endgame,4,0.714,no_threats,3,120,1,900400,Minimax,0.0057,0.0,1
+Connect Four,Endgame,4,0.714,tactical,3,120,1,900400,Minimax,0.0116,0.0,1
+Connect Four,Endgame,4,0.714,baseline,3,120,-1,900401,MCTS,0.0,0.0182,1
+Connect Four,Endgame,4,0.714,no_threats,3,120,-1,900401,MCTS,0.0,0.0168,1
+Connect Four,Endgame,4,0.714,tactical,3,120,-1,900401,MCTS,0.0,0.0635,1
+Connect Four,Endgame,5,0.714,baseline,3,120,1,900500,MCTS,0.0196,0.057,2
+Connect Four,Endgame,5,0.714,no_threats,3,120,1,900500,MCTS,0.0103,0.0236,2
+Connect Four,Endgame,5,0.714,tactical,3,120,1,900500,MCTS,0.0392,0.0216,2
+Connect Four,Endgame,5,0.714,baseline,3,120,-1,900501,Minimax,0.0084,0.0281,2
+Connect Four,Endgame,5,0.714,no_threats,3,120,-1,900501,Minimax,0.0061,0.0346,2
+Connect Four,Endgame,5,0.714,tactical,3,120,-1,900501,Minimax,0.0105,0.0315,2
+Connect Four,Endgame,6,0.714,baseline,3,120,1,900600,MCTS,0.0227,0.0133,2
+Connect Four,Endgame,6,0.714,no_threats,3,120,1,900600,MCTS,0.0276,0.017,2
+Connect Four,Endgame,6,0.714,tactical,3,120,1,900600,MCTS,0.0586,0.0222,2
+Connect Four,Endgame,6,0.714,baseline,3,120,-1,900601,Minimax,0.0158,0.0298,2
+Connect Four,Endgame,6,0.714,no_threats,3,120,-1,900601,Minimax,0.0106,0.0357,2
+Connect Four,Endgame,6,0.714,tactical,3,120,-1,900601,Minimax,0.0221,0.0269,2
+Connect Four,Endgame,7,0.714,baseline,3,120,1,900700,Minimax,0.0013,0.0,1
+Connect Four,Endgame,7,0.714,no_threats,3,120,1,900700,Minimax,0.0014,0.0,1
+Connect Four,Endgame,7,0.714,tactical,3,120,1,900700,Minimax,0.0016,0.0,1
+Connect Four,Endgame,7,0.714,baseline,3,120,-1,900701,MCTS,0.0217,0.0884,11
+Connect Four,Endgame,7,0.714,no_threats,3,120,-1,900701,MCTS,0.0085,0.0452,5
+Connect Four,Endgame,7,0.714,tactical,3,120,-1,900701,MCTS,0.0236,0.0606,9
+Connect Four,Endgame,8,0.714,baseline,3,120,1,900800,Minimax,0.0142,0.0,1
+Connect Four,Endgame,8,0.714,no_threats,3,120,1,900800,Minimax,0.0048,0.0,1
+Connect Four,Endgame,8,0.714,tactical,3,120,1,900800,Minimax,0.0273,0.0,1
+Connect Four,Endgame,8,0.714,baseline,3,120,-1,900801,MCTS,0.0,0.0197,1
+Connect Four,Endgame,8,0.714,no_threats,3,120,-1,900801,MCTS,0.0,0.0144,1
+Connect Four,Endgame,8,0.714,tactical,3,120,-1,900801,MCTS,0.0,0.0188,1
+Connect Four,Endgame,9,0.714,baseline,3,120,1,900900,Minimax,0.0084,0.0,1
+Connect Four,Endgame,9,0.714,no_threats,3,120,1,900900,Minimax,0.0045,0.0,1
+Connect Four,Endgame,9,0.714,tactical,3,120,1,900900,Minimax,0.0144,0.0,1
+Connect Four,Endgame,9,0.714,baseline,3,120,-1,900901,MCTS,0.0,0.0132,1
+Connect Four,Endgame,9,0.714,no_threats,3,120,-1,900901,MCTS,0.0,0.0195,1
+Connect Four,Endgame,9,0.714,tactical,3,120,-1,900901,MCTS,0.0,0.0174,1
+Connect Four,Endgame,10,0.714,baseline,3,120,1,901000,Minimax,0.0066,0.0,1
+Connect Four,Endgame,10,0.714,no_threats,3,120,1,901000,Minimax,0.0072,0.0,1
+Connect Four,Endgame,10,0.714,tactical,3,120,1,901000,Minimax,0.014,0.0,1
+Connect Four,Endgame,10,0.714,baseline,3,120,-1,901001,MCTS,0.0,0.0181,1
+Connect Four,Endgame,10,0.714,no_threats,3,120,-1,901001,MCTS,0.0,0.019,1
+Connect Four,Endgame,10,0.714,tactical,3,120,-1,901001,MCTS,0.0,0.0175,1
+Othello,Early,1,0.203,baseline,3,120,1,1800100,Minimax,5.6076,39.5237,52
+Othello,Early,1,0.203,mobility,3,120,1,1800100,MCTS,7.4368,36.6094,52
+Othello,Early,1,0.203,baseline,3,120,-1,1800101,Minimax,4.4648,31.3858,51
+Othello,Early,1,0.203,mobility,3,120,-1,1800101,Minimax,11.6984,44.7694,51
+Othello,Early,2,0.203,baseline,3,120,1,1800200,Minimax,5.572,60.0909,52
+Othello,Early,2,0.203,mobility,3,120,1,1800200,Minimax,10.3362,53.595,52
+Othello,Early,2,0.203,baseline,3,120,-1,1800201,MCTS,2.2875,46.3703,53
+Othello,Early,2,0.203,mobility,3,120,-1,1800201,Minimax,8.2963,46.8094,51
+Othello,Early,3,0.203,baseline,3,120,1,1800300,Minimax,4.2195,42.6853,52
+Othello,Early,3,0.203,mobility,3,120,1,1800300,Minimax,5.9833,30.7891,52
+Othello,Early,3,0.203,baseline,3,120,-1,1800301,MCTS,3.9677,30.8673,52
+Othello,Early,3,0.203,mobility,3,120,-1,1800301,Minimax,6.9704,28.9792,51
+Othello,Early,4,0.203,baseline,3,120,1,1800400,MCTS,6.4966,35.659,51
+Othello,Early,4,0.203,mobility,3,120,1,1800400,MCTS,5.719,32.2012,51
+Othello,Early,4,0.203,baseline,3,120,-1,1800401,MCTS,2.9154,30.4687,52
+Othello,Early,4,0.203,mobility,3,120,-1,1800401,Minimax,6.7847,31.187,51
+Othello,Early,5,0.203,baseline,3,120,1,1800500,MCTS,3.6493,33.4971,51
+Othello,Early,5,0.203,mobility,3,120,1,1800500,MCTS,13.2095,51.061,51
+Othello,Early,5,0.203,baseline,3,120,-1,1800501,Minimax,19.344,72.3652,51
+Othello,Early,5,0.203,mobility,3,120,-1,1800501,Minimax,33.2462,112.8475,53
+Othello,Early,6,0.203,baseline,3,120,1,1800600,MCTS,13.1304,100.6189,51
+Othello,Early,6,0.203,mobility,3,120,1,1800600,MCTS,14.3621,74.8068,51
+Othello,Early,6,0.203,baseline,3,120,-1,1800601,MCTS,7.333,67.6878,52
+Othello,Early,6,0.203,mobility,3,120,-1,1800601,Minimax,14.5421,71.0913,53
+Othello,Early,7,0.203,baseline,3,120,1,1800700,MCTS,13.8781,75.6969,51
+Othello,Early,7,0.203,mobility,3,120,1,1800700,Minimax,21.4686,73.1808,51
+Othello,Early,7,0.203,baseline,3,120,-1,1800701,MCTS,10.1039,70.3459,52
+Othello,Early,7,0.203,mobility,3,120,-1,1800701,Minimax,14.6709,70.0471,51
+Othello,Early,8,0.203,baseline,3,120,1,1800800,MCTS,8.1105,84.792,51
+Othello,Early,8,0.203,mobility,3,120,1,1800800,Minimax,17.1904,83.8773,52
+Othello,Early,8,0.203,baseline,3,120,-1,1800801,MCTS,9.2835,66.5288,52
+Othello,Early,8,0.203,mobility,3,120,-1,1800801,MCTS,16.7148,63.2613,52
+Othello,Early,9,0.203,baseline,3,120,1,1800900,MCTS,6.6641,67.22,51
+Othello,Early,9,0.203,mobility,3,120,1,1800900,Minimax,14.2231,65.0665,55
+Othello,Early,9,0.203,baseline,3,120,-1,1800901,MCTS,10.6529,86.8972,51
+Othello,Early,9,0.203,mobility,3,120,-1,1800901,Minimax,23.8038,64.9389,51
+Othello,Early,10,0.203,baseline,3,120,1,1801000,MCTS,6.2339,68.5369,51
+Othello,Early,10,0.203,mobility,3,120,1,1801000,MCTS,12.4748,68.5142,51
+Othello,Early,10,0.203,baseline,3,120,-1,1801001,Minimax,6.0016,66.1747,51
+Othello,Early,10,0.203,mobility,3,120,-1,1801001,Minimax,12.0095,62.8489,51
+Othello,Endgame,1,0.703,baseline,3,120,1,1900100,Minimax,1.0002,5.4531,19
+Othello,Endgame,1,0.703,mobility,3,120,1,1900100,Minimax,1.523,5.5285,22
+Othello,Endgame,1,0.703,baseline,3,120,-1,1900101,MCTS,1.0291,5.5672,20
+Othello,Endgame,1,0.703,mobility,3,120,-1,1900101,MCTS,1.2482,5.0087,20
+Othello,Endgame,2,0.703,baseline,3,120,1,1900200,Minimax,0.7043,5.664,20
+Othello,Endgame,2,0.703,mobility,3,120,1,1900200,Minimax,0.9627,5.8055,20
+Othello,Endgame,2,0.703,baseline,3,120,-1,1900201,MCTS,0.9757,5.0109,19
+Othello,Endgame,2,0.703,mobility,3,120,-1,1900201,MCTS,1.17,5.7642,19
+Othello,Endgame,3,0.703,baseline,3,120,1,1900300,Minimax,0.9594,6.1086,20
+Othello,Endgame,3,0.703,mobility,3,120,1,1900300,Minimax,1.3226,6.0405,20
+Othello,Endgame,3,0.703,baseline,3,120,-1,1900301,MCTS,1.0906,4.9439,19
+Othello,Endgame,3,0.703,mobility,3,120,-1,1900301,MCTS,1.3239,4.9519,19
+Othello,Endgame,4,0.703,baseline,3,120,1,1900400,MCTS,0.4315,5.5282,19
+Othello,Endgame,4,0.703,mobility,3,120,1,1900400,Minimax,0.7667,5.4097,20
+Othello,Endgame,4,0.703,baseline,3,120,-1,1900401,MCTS,0.8957,4.7418,19
+Othello,Endgame,4,0.703,mobility,3,120,-1,1900401,MCTS,1.2247,4.796,20
+Othello,Endgame,5,0.703,baseline,3,120,1,1900500,MCTS,0.9085,5.6045,19
+Othello,Endgame,5,0.703,mobility,3,120,1,1900500,MCTS,2.0377,5.9341,19
+Othello,Endgame,5,0.703,baseline,3,120,-1,1900501,MCTS,0.7533,4.943,19
+Othello,Endgame,5,0.703,mobility,3,120,-1,1900501,MCTS,0.8615,4.8585,20
+Othello,Endgame,6,0.703,baseline,3,120,1,1900600,MCTS,0.4178,5.7957,19
+Othello,Endgame,6,0.703,mobility,3,120,1,1900600,MCTS,0.7892,5.7755,19
+Othello,Endgame,6,0.703,baseline,3,120,-1,1900601,MCTS,0.799,5.066,19
+Othello,Endgame,6,0.703,mobility,3,120,-1,1900601,Minimax,1.1084,4.5463,20
+Othello,Endgame,7,0.703,baseline,3,120,1,1900700,Minimax,0.8512,5.6412,19
+Othello,Endgame,7,0.703,mobility,3,120,1,1900700,Minimax,1.4318,5.5825,20
+Othello,Endgame,7,0.703,baseline,3,120,-1,1900701,MCTS,1.2957,5.0156,20
+Othello,Endgame,7,0.703,mobility,3,120,-1,1900701,MCTS,1.5311,4.8149,19
+Othello,Endgame,8,0.703,baseline,3,120,1,1900800,MCTS,0.5031,6.5366,19
+Othello,Endgame,8,0.703,mobility,3,120,1,1900800,MCTS,2.6458,11.8561,19
+Othello,Endgame,8,0.703,baseline,3,120,-1,1900801,Minimax,1.0643,5.5439,19
+Othello,Endgame,8,0.703,mobility,3,120,-1,1900801,Minimax,1.2888,4.6082,19
+Othello,Endgame,9,0.703,baseline,3,120,1,1900900,MCTS,0.474,5.3687,19
+Othello,Endgame,9,0.703,mobility,3,120,1,1900900,MCTS,0.5718,5.412,19
+Othello,Endgame,9,0.703,baseline,3,120,-1,1900901,MCTS,0.7166,4.4635,20
+Othello,Endgame,9,0.703,mobility,3,120,-1,1900901,Minimax,0.8111,4.1525,21
+Othello,Endgame,10,0.703,baseline,3,120,1,1901000,Minimax,0.5259,5.8062,20
+Othello,Endgame,10,0.703,mobility,3,120,1,1901000,Minimax,0.681,5.2793,20
+Othello,Endgame,10,0.703,baseline,3,120,-1,1901001,MCTS,0.6667,4.8011,20
+Othello,Endgame,10,0.703,mobility,3,120,-1,1901001,MCTS,1.0533,4.8765,19
