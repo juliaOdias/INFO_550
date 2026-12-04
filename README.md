@@ -47,11 +47,11 @@ The results are saved in `hypothesis_results.csv`.
 
 ## Algorithms
 
-- **Minimax:** Depth-limited search with Alpha-Beta Pruning and Move Ordering. Configurable depths of 2, 3, and 4. The Connect Four evaluation function considers center control and potential winning sequences. The Othello evaluation function uses positional weights and piece differences. Additional evaluation modes allow the investigation of mobility and tactical threats.
+- **Minimax:** Depth-limited search with Alpha-Beta Pruning and Move Ordering at the root of the search tree. Configurable depths of 2, 3, and 4. The Connect Four evaluation function considers center control and potential winning sequences. The Othello evaluation function uses positional weights and piece differences. Additional evaluation modes allow the investigation of mobility and tactical threats.
 
 - **MCTS:** UCB1 selection, expansion, random rollouts, and backpropagation. Configurable iterations of 40, 120, 300, and 500 per move.
 
-- **RandomAgent:** Selects random legal moves using a configurable seed. Used for baseline demonstrations and reproducible starting-position generation.
+- **RandomAgent:** Selects random legal moves using a configurable seed. Used for baseline demonstrations.
 
 ### Additional evaluation functions
 
@@ -80,7 +80,7 @@ Install dependencies:
 python -m pip install -r requirements.txt
 ```
 
-Run the basic Random vs Random demonstration:
+Run the terminal demonstrations of Random vs Random and Minimax vs MCTS:
 
 ```bash
 python demo.py
@@ -161,7 +161,7 @@ Execution time represents the accumulated decision time of each algorithm during
 - `algorithms.py`: RandomAgent, Minimax with Alpha-Beta Pruning and Move Ordering, and MCTS with UCB1.
 - `comparisons.py`: Early Game and Endgame experiments, parameter comparisons, additional hypothesis experiments, execution-time measurements, CSV results, and charts.
 - `analysis.py`: Additional results analysis and visualization.
-- `demo.py`: Random vs Random terminal demonstrations for both games.
+- `demo.py`: Terminal demonstrations of RandomAgent, Minimax, and MCTS using Connect Four and Othello.
 - `visual_arena.py`: Optional Tkinter AI vs AI and Human vs AI demonstration.
 - `requirements.txt`: Python dependencies.
 - `parameter_results.csv`: Parameter experiment results.

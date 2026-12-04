@@ -166,7 +166,7 @@ class VisualArena:
         elif mode == "Human vs Minimax":
             self.agents = {human_player: ("Human", None),-human_player: ("Minimax", minimax)}
         else:
-                elf.agents = {human_player: ("Human", None),-human_player: ("MCTS", mcts)}
+                self.agents = {human_player: ("Human", None),-human_player: ("MCTS", mcts)}
         self.running = True
         self.paused = False
         self.pause_button.configure(text="Pause")
